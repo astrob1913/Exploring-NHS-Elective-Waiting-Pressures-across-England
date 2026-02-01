@@ -5,6 +5,7 @@ This repository contains the materials for an applied data analysis project exam
 The analysis combines structured data preparation with exploratory and comparative visual analysis to identify patterns, inequalities, and mismatches in elective care pressure that are not visible in national summary statistics.
 
 - Data Sources:
+  
 The project integrates three publicly available datasets:
 
 1) RTT backlog and severity data (incomplete pathways with decision to admit)
@@ -14,6 +15,7 @@ The project integrates three publicly available datasets:
 All datasets were harmonised at the NHS England commissioning region level prior to analysis.
 
 - Analytical Approach:
+  
 The analytical workflow follows a structured, multi-stage process:
 
 1) Data harmonisation and integration across datasets
@@ -24,6 +26,7 @@ The analytical workflow follows a structured, multi-stage process:
 The workflow is documented visually in the analytical workflow diagram included in this repository.
 
 - Research Questions:
+  
 The analysis is organised around four analytical questions:
 
 1) Regional waiting pressure – How does proportional waiting severity vary across NHS England regions?
